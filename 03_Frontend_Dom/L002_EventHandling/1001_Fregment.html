@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document Fragment Example</title>
+</head>
+<body>
+
+    <ul class="myList"></ul>
+
+    <script>
+        const list = document.querySelector(".myList");
+
+        // Create a document fragment
+        const fragment = document.createDocumentFragment();
+
+        // Add multiple elements to the fragment
+        for (let i = 1; i <= 5; i++) {
+            const li = document.createElement("li");
+            li.textContent = "Item " + i;
+
+            fragment.appendChild(li);
+        }
+
+        // Append everything to the actual DOM at once
+        list.appendChild(fragment);
+    </script>
+
+</body>
+</html>

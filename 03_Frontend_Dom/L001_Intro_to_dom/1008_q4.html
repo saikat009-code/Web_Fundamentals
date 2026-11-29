@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button>Click me</button>
+    <input type="text" placeholder="Type here" />
+    <ul></ul>
+</body>
+
+<script>
+
+    const button = document.querySelector('button');
+    const input = document.querySelector('input');
+    const ul = document.querySelector('ul');
+
+    button.addEventListener('click', myFunction);
+
+
+    function myFunction(){
+        if(input.value){
+            const newLi = document.createElement('li');
+            newLi.innerText = input.value;
+            ul.appendChild(newLi);
+            input.value = '';
+        }else{
+            alert('Please enter a value');
+        }
+    }
+
+</script>
+</html>

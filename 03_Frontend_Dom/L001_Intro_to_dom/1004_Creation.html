@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>I am the List</h1>
+    <ul>
+        <!-- <li>I'm the coffee</li> -->
+    </ul>
+    
+</body>
+
+<script>
+    // 1. Create a new li element
+    const li = document.createElement('li');
+    
+    // add attribute + inner content
+    li.innerText = "I'm the coffee";
+    console.log(li);
+
+    // select existing parent element
+    const ul = document.querySelector('ul');
+
+    //add element to your parent or tree
+    ul.append(li);
+   
+</script>
+</html>

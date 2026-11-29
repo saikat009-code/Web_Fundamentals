@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event listener example</title>
+</head>
+
+<style>
+    .myDiv {
+        width: 200px;
+        height: 200px;
+        background-color: lightblue;
+        border: 1px solid black;
+    }
+</style>
+<body>
+    <div class="myDiv"></div>
+
+    
+</body>
+
+<script>
+    const selectDiv = document.querySelector(".myDiv");
+
+    //---- inline ---
+    // selectDiv.onclick = function() {
+    //     alert("Div clicked!");
+    // }
+
+    // selectDiv.onclick = function() {
+    //     alert("Div clicked again!");
+    // }
+
+
+
+
+    //---- eventListener ---
+    // selectDiv.addEventListener("click", function() {
+    //     alert("Div clicked!");
+    // });
+
+    // selectDiv.addEventListener("click", function() {
+    //     alert("Div clicked again!");
+    // });
+
+    selectDiv.addEventListener("click", function() {
+        const txt = document.createElement("h1");
+        txt.textContent = "Hello";
+        document.body.appendChild(txt);
+    });
+</script>
+</html>
